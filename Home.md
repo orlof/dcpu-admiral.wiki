@@ -18,7 +18,9 @@ _...and yes, it is hard re-program reactor core routines in 374 seconds to preve
 _But we have enlisted to the Verge Station, not because it is easy, but because it is Hard!_
 
 VERGE STATION CREW PRESENTS
+
    A D M I R A L - 1 6 
+
      pure interpreter
 
 ***
