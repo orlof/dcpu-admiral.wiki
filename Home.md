@@ -1,0 +1,1 @@
+Welcome to the dcpu-admiral wiki!
