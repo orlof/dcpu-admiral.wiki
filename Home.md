@@ -25,7 +25,7 @@ VERGE STATION CREW PRESENTS
 A D M I R A L - 1 6 
 pure interpreter
 </pre>
-<center>
+</center>
 
 ***
 
