@@ -5,17 +5,17 @@
 
 ***
 
-Greetings from Verge Station
+_Greetings from Verge Station_
 
-Verge Station is located in the outskirts of uncharted space. It's isolated place with no outside contacts. All the hi-tech resources that we have, we bought here with us.
+_Verge Station is located in the outskirts of uncharted space. It's isolated place with no outside contacts. All the hi-tech resources that we have, we bought here with us._
 
-Our deep space station is furnished with double-DCPU -unit. And that is all the computing power we have. In an isolated place like this, all software is developed by ourselves - with the trusty D-DCPU.
+_Our deep space station is furnished with double-DCPU -unit. And that is all the computing power we have. In an isolated place like this, all software is developed by ourselves - with the trusty D-DCPU._
 
-Yes, it's hard to write code with LEM resolution...
-Yes, it's hard to fit IDE, runtime and applications into 64k
-...and yes, it is hard re-program reactor core routines in 374 seconds to prevent meltdown!
+_Yes, it's hard to write code with LEM resolution..._
+_Yes, it's hard to fit IDE, runtime and applications into 64k_
+_...and yes, it is hard re-program reactor core routines in 374 seconds to prevent meltdown!_
 
-But we have enlisted to the Verge Station, not because it is easy, but because it is Hard!
+_But we have enlisted to the Verge Station, not because it is easy, but because it is Hard!_
 
 VERGE STATION CREW PRESENTS
    A D M I R A L - 1 6 
