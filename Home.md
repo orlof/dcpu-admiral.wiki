@@ -7,8 +7,9 @@
 Background story - in character
 
 ***
+
 ## Documentation
 
-[User Manual](User Manual)
+[User-Guide](User Guide)
 
 Technical Specifications
