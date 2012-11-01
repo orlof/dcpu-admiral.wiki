@@ -10,6 +10,6 @@ Background story - in character
 
 ## Documentation
 
-[User-Guide](User Guide)
+[User-Guide]
 
-Technical Specifications
+[Technical-Specification]
