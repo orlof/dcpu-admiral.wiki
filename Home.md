@@ -1,4 +1,3 @@
-
 ***
 
 # A D M I R A L - 1 6
@@ -8,8 +7,8 @@
 Background story - in character
 
 ***
-Documentation
+## Documentation
 
-User Manual
+[User Manual](User Manual)
 
 Technical Specifications
