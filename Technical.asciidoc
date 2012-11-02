@@ -1,0 +1,116 @@
+# Code structure
+
+Assembler code is divided into following files. The division is a result of code evolution and is has not been refactored for some time.
+
+## Interpreter
+
+### Main Loop
+Initializes the screen, heap and global scope. Then enters main loop:
+
+1. Wait for line of text from keyboard
+1. Loop
+  1. Get next token from lexer
+  1. Evaluate token by parser
+
+### Scopes
+
+Interpreter also contains subroutines to add/get/delete items in scopes. Scopes are implemented with dict, but they recursively manipulate also "parent" dicts. Parent dict is used for scope inheritance (inherit function scope to block) and parent dict is stored with key "_".
+
+### Error Handling
+
+recover subroutine is called whenever interpreter detects error. Recover clears all other than global scope and returns to main loop.
+
+# Parser
+
+Vaughan Pratt presented "Top Down Operator Precedence" at the first annual Principles of Programming Languages Symposium in Boston in 1973. In the paper Pratt described a parsing technique that combines the best properties of Recursive Descent and Floyd's Operator Precedence.
+
+Pratt's original formulation worked with functional languages in which everything is an expression. Admiral has statements that are not as nestable as expressions. Admiral parser uses Pratt's technique, but it adds statements as traditional top down parser on top of it.
+
+# Lexer
+
+Nothing fancy here.
+
+# Memory
+
+Memory implements heap-management. It provides alloc and realloc subroutines, and garbage collector. 
+
+# Stdlib
+
+All kinds of generic subroutines that didn't fit anywhere else.
+
+# Editor
+
+Short implementation of typical gap buffer editor. Screen update could be optimized when only one line is affected, but DCPU doesn't seem to need it.
+
+# Data
+
+
+;----------------------------------------------------------------
+; DATA TYPES
+;----------------------------------------------------------------
+; SPECIAL TYPES
+#define TYPE_END 0x1000
+#define TYPE_NONE 0x2000
+#define TYPE_ERROR 0x4000
+#define TYPE_CONTROL 0x8000
+
+; VALUE TYPES
+#define TYPE_BOOLEAN 0x0002
+#define TYPE_INT 0x0004
+#define TYPE_FLOAT 0x0008
+
+#define TYPE_STRING 0x0010
+#define TYPE_TUPLE 0x0020
+#define TYPE_LIST 0x0040
+#define TYPE_DICT 0x0080
+
+#define TYPE_TUPLE_COMMA 0x0001
+
+; TARGET TYPES (LEFT SIDES OF ASSIGNMENT)
+#define TYPE_NAME 0x0100
+#define TYPE_REFERENCE 0x0200
+#define TYPE_SUBSCRIPTION 0x0400
+
+
+
+
+
+# Call Conventions
+
+This chapter describes 
+* subroutine preamble and postamble
+* stack composition
+
+`
+; preamble - subroutine must push sizeof(args), sizeof(heap refs) and sizeof(locals)
+; and then call preamble before doing ANYTHING else
+;
+; Stack after preamble
+; [preamble]
+; [sp+ 0] [fp- 1] heap reference (<-sp)
+; [sp+ 1] [fp+ 0] FP (<-z)
+; [sp+ 2] [fp+ 1] y
+; [sp+ 3] [fp+ 2] j
+; [sp+ 4] [fp+ 3] i
+; [sp+ 5] [fp+ 4] c
+; [sp+ 6] [fp+ 5] b
+; [sp+ 7] [fp+ 6] a
+; [callee]
+; [sp+ 8] [fp+ 7] sizeof(heap_references) (e.g. 1)
+; [sp+ 9] [fp+ 8] sizeof(args) (e.g. 2)
+; [caller]
+; [sp+10] [fp+9] RTS (to caller func)
+; [sp+11] [fp+10] arg2 (rightmost)
+; [sp+12] [fp+11] arg1 (leftmost)
+`
+
+# Memory management
+
+This chapter describes
+* heap structure
+* alloc, realloc
+* garbage collection
+
+# Parser
+
+# Data
