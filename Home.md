@@ -1,7 +1,7 @@
 ***
 
 # A D M I R A L - 1 6
-###### _pure interpreter_
+###### _PURE INTERPRETED LANGUAGE FOR THE FRINGE COLONIES_
 
 ***
 
