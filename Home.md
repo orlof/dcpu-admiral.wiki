@@ -18,16 +18,3 @@ _...and yes, it is hard to re-program the reactor core in 374.3 seconds to preve
 _But we have enlisted to the Verge Station, not because it is easy, but because it is Hard!_
 
 ***
-
-<center>
-<pre>
-VERGE STATION PRESENTS
-
-           -= A D M I R A L - 1 6 =-
-
-PURE INTERPRETED LANGUAGE FOR THE FRINGE COLONIES
-</pre>
-</center>
-
-***
-
